@@ -1,9 +1,4 @@
 # Deep-learning-course
-Coursework and final project for Deep Learning course. Includes theoretical solutions and Python, jupyer notebook implementations of neural network models like CNNs, RNNs, VAE, Transformers, GAN, etc.
-
-**Deep Learning Coursework**  
-https://github.com/MohammadParsaTheFirst/Deep-learning-course
-
 A collection of homework assignments from a deep learning course. The repository contains theoretical notes and practical implementations (mostly PyTorch / Jupyter notebooks) covering classical methods through more recent architectures.
 
 ### Homeworks
