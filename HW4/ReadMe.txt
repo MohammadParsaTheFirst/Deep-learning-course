@@ -7,5 +7,3 @@ https://github.com/MohammadParsaTheFirst/Deep-learning-course/tree/main/HW4
 # std id : 400101204                #
 #####################################
 
-i will appreciate if you follow me on github as well, 
-i will also follow back.
